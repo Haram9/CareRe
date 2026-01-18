@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareRe - Adopt a Friend</title>
+    <link rel="stylesheet" href="styleR.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <h1 class="nav-title">CareRe 🐾</h1>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="signR.html#signin" id="nav-sign-in">Sign In</a></li>
+                <li><a href="uploadR.html#upload" id="nav-sign-in">Upload</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="container">
+        <h2>Welcome to CareRe!</h2>
+        <p>We help you find the perfect companion. Browse our adorable rescued pets ready for adoption!</p>
+        <a href="#pets" class="cta-button">Meet the Pets</a>
+    </div>
+</section>
+<style>
+
+    /* Hero Section */
+    .hero {
+        height: 70vh;
+        background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1534361960057-19889db9621e');
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+        padding: 0 5%;
+    }
+</style>
+
+    <!-- Pets Section -->
+    <section id="pets" class="pets">
+        <div class="container">
+            <h2>Meet Our Furry Friends 🐶🐱</h2>
+            <div class="pet-grid">
+                <div class="pet-card">
+                    <img src="images/Clue.jpg" alt="C:\xampp\htdocs\CareRe\images\Clue.jpg">
+                    <h3>Clue</h3>
+                    <p>Breed: Doberman</p>
+                    <p>Age: 2 months</p>
+                    <p>Location: Rawalpindi</p>
+                    <a href="adoptR.html" class="adopt-button" onclick="handleAdoption('Clue', 'Doberman', '2 months', 'Rawalpindi')">Adopt Me!</a>
+                </div>
+                <div class="pet-card">
+                    <img src="images/Mogambo2.jpg" alt="C:\xampp\htdocs\CareRe\images\Mogambo2.jpg">
+                    <h3>Mogambo</h3>
+                    <p>Breed: Arabian Mau</p>
+                    <p>Age: 3.5 years</p>
+                    <p>Location: Rawalpindi</p>
+                    <a href="adoptR.html" class="adopt-button" onclick="handleAdoption('Mogambo', 'Arabian Mau', '3.5 years', 'Rawalpindi')">Adopt Me!</a>
+                </div>
+                <div class="pet-card">
+                    <img src="images/Pink.jpg" alt="C:\xampp\htdocs\CareRe\images\Pink.jpg">
+                    <h3>Pink</h3>
+                    <p>Breed: Moggie</p>
+                    <p>Age: 7 months</p>
+                    <p>Location: Islamabad</p>
+                    <a href="adoptR.html" class="adopt-button" onclick="handleAdoption('Pink', 'Moggie', '7 months', 'Islamabad')">Adopt Me!</a>
+                </div>
+            </div>
+            <div class="more-pets">
+                <a href="PetsR.html" class="more-pets-button">See More Pets</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About CareRe 🐾</h2>
+            <p>CareRe is a compassionate non-profit organization dedicated to rescuing and rehoming abandoned and stray animals. Our mission is to connect loving families with pets in need, ensuring they find safe and caring homes. We promote responsible pet ownership, provide essential veterinary care, and work tirelessly to raise awareness about animal welfare. Whether you're looking to adopt a furry friend or support our cause, CareRe is here to make a difference—one paw at a time.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <form action="contact.php" method="post">
+        <input type="hidden" name="form_type" value="contact">
+        <section id="contact" class="contact">
+            <div class="leave-review">
+                <h2>Contact Us 📧</h2>
+                <p>Have questions? Reach out to us!</p>
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </div>
+        </section>
+    </form>
+
+    <!-- User Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2>User Reviews 🗣️</h2>
+            <p>See what our adopters have to say about their experience with CareRe!</p>
+            <div class="review-grid">
+                <div class="review-card">
+                    <h3>Waleed</h3>
+                    <p>"Adopting my cat from CareRe was the best decision! The process was smooth, and the team was so supportive."</p>
+                </div>
+                <div class="review-card">
+                    <h3>Ahmed</h3>
+                    <p>"We found our perfect pup through CareRe. The staff was friendly, and we love our new family member!"</p>
+                </div>
+                <div class="review-card">
+                    <h3>Saad</h3>
+                    <p>"CareRe made the pet adoption process so enjoyable and stress-free. The team was supportive and guided me through every step, and I found the most amazing cat to welcome into my home."</p>
+                </div>
+            </div>
+            <div class="leave-review">
+                <form action="reviews.php" method="post">
+                    <h3>Leave a Review</h3>
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <textarea name="review" placeholder="Write your review..." required></textarea>
+                    <button type="submit">Submit Review</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container" id="chatbotContainer">
+        <div class="chat-header">
+            <h3>CareRe Buddy 🐾</h3>
+            <button class="close-btn" onclick="toggleChat()">×</button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="bot-message">Hello! I'm CareRe Buddy. How can I help you today?</div>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="userInput" placeholder="Type your message...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+    <button class="chatbot-toggle" onclick="toggleChat()">💬</button>
+    <script defer src="scriptR.js"></script>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 CareRe. All rights reserved. 🐾</p>
+        </div>
+    </footer>
+</body>
+</html>

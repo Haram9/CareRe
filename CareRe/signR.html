@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareRe - Adopt a Friend</title>
+    <link rel="stylesheet" href="styleR.css">
+    <script src="script.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <h1 class="nav-title">CareRe 🐾</h1>
+            <ul>
+                <li><a href="./indexR.html">Home</a></li>
+                <li><a href="./indexR.html#about">About Us</a></li>
+                <li><a href="./indexR.html#contact">Contact</a></li>
+                <li><a href="./indexR.html#reviews">Reviews</a></li>
+                <li><a href="uploadR.html#upload" id="nav-sign-in">Upload</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Sign In Form -->
+    <div id="signin" class="auth-container">
+        <h2>Sign In</h2>
+        <form method="post" action="connect.php" class="auth-form">
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button type="submit">Sign In</button>
+        </form>
+        <div class="forgot-password">
+            <a href="indexR.html#contact">Forgot Password?</a>
+        </div>
+        <p>Don't have an account? <a href="#signup" onclick="toggleForms('signup')">Sign Up</a></p>
+    </div>
+
+    <!-- Sign Up Form -->
+    <div id="signup" class="auth-container">
+        <h2>Sign Up</h2>
+        <form method="post" action="register.php" class="auth-form">
+            <input type="text" name="first_name" placeholder="First Name" required>
+            <input type="text" name="last_name" placeholder="Last Name" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button type="submit">Sign Up</button>
+        </form>
+        <p>Already have an account? <a href="#signin" onclick="toggleForms('signin')">Sign In</a></p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Pets - CareRe</title>
+    <link rel="stylesheet" href="styleR.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+    <style>
+        .loading {
+            text-align: center;
+            padding: 20px;
+            font-style: italic;
+            color: #666;
+        }
+        .error-message {
+            color: red;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <h1 class="nav-title">CareRe 🐾</h1>
+            <ul>
+                <li><a href="./indexR.html">Home</a></li>
+                <li><a href="./indexR.html#about">About Us</a></li>
+                <li><a href="./indexR.html#contact">Contact</a></li>
+                <li><a href="./indexR.html#reviews">Reviews</a></li>
+                <li><a href="signR.html#signin" id="nav-sign-in">Sign In</a></li>
+                <li><a href="uploadR.html#upload" id="nav-sign-in">Upload</a></li>
+            </ul>
+        </div>
+    </nav>
+
+ 
+
+    <!-- Pets Section -->
+    <section id="pets" class="pets">
+        <div class="container">
+            <h2>All Pets 🐶🐱</h2>
+          <div class="pet-grid">
+                <div class="pet-card">
+                    <img src="images/Clue.jpg" alt="C:\xampp\htdocs\CareRe\images\Clue.jpg">
+                    <h3>Clue</h3>
+                    <p>Breed: Doberman </p>
+                    <p>Age: 2 months </p>
+                    <p>Location: Rawalpindi </p>
+                    <p>Note: Best boy </p>
+                     <a href="adoptR.html" class="adopt-button"
+                     onclick="handleAdoption('Clue', 'Doberman', '2 months', 'Rawalpindi')">
+                    Adopt Me! </a>
+                </div>
+
+                <div class="pet-card">
+                    <img src="images/Mogambo2.jpg" alt="C:\xampp\htdocs\CareRe\images\Mogambo2.jpg">                    <h3>Mogambo</h3>
+                    <p>Breed: Arabian Mau</p>
+                    <p>Age: 3.2 year</p>
+                    <p>Location: Rawalpindi</p>
+                     <p>Note: Diva </p>
+                    <a href="adoptR.html" class="adopt-button" 
+                    onclick="handleAdoption('Mogambo', 'Arabian Mau', '3.5 years', 'Rawalpindi')">
+                    Adopt Me! </a>
+                    </div>
+
+                <div class="pet-card">
+                    <img src="images/Pink.jpg" alt="C:\xampp\htdocs\CareRe\images\Pink.jpg">
+                    <h3>Pink</h3>
+                    <p>Breed: Moggie</p>
+                    <p>Age: 7 months </p>
+                    <p>Location: Islamabad</p>
+                    <p>Note: Sweetest </p>
+                    <a href="adoptR.html" class="adopt-button" 
+                 onclick="handleAdoption('Pink', 'Moggie', '7 months', 'Islamabad')">
+                 Adopt Me!</a>
+                </div>
+
+                 <div class="pet-card">
+                    <img src="images/Edward the second.jpg" alt="C:\xampp\htdocs\CareRe\images\Edward the second.jpg">
+                    <h3>Edward the second</h3>
+                    <p>Breed: Royalty</p>
+                    <p>Age: 9 months </p>
+                    <p>Location: Karachi</p>
+                    <p>Note: gives hugs </p>
+                    <a href="adoptR.html" class="adopt-button" 
+                    onclick="handleAdoption('Edward the second', 'Royalty', ' 9 months', 'Karachi')">
+                    Adopt Me! </a>
+                    </div>
+
+                 <div class="pet-card">
+                    <img src="images/Mano.jpg" alt="C:\xampp\htdocs\CareRe\images\Mano.jpg">
+                    <h3>Mano</h3>
+                    <p>Breed: Persian</p>
+                    <p>Age: 2 years </p>
+                    <p>Location: Lahore</p>
+                    <p>Note: In the mafia </p>
+                    <a href="adoptR.html" class="adopt-button" 
+                    onclick="handleAdoption('Mano', 'Persian', '2 years', 'Lahore')">
+                    Adopt Me! </a>
+                    </div>
+                
+                <div class="pet-card">
+                    <img src="images/Gollu the judgemental.jpg" alt="C:\xampp\htdocs\CareRe\images\Gollu the judgemental.jpg">
+                    <h3>Gollu the judgemental</h3>
+                    <p>Breed: shoe string</p>
+                    <p>Age: 1 year </p>
+                    <p>Location: Everywhere</p>
+                    <p>Note: shows no mercy </p>
+                    <a href="adoptR.html" class="adopt-button" 
+                    onclick="handleAdoption('Gollu the judgemental', 'shoe string', ' 1 year', 'Everywhere')">
+                    Adopt Me! </a>
+                    </div> 
+                
+                <div class="pet-card">
+                    <img src="images/Unda.jpeg" alt="C:\xampp\htdocs\CareRe\images\Unda.jpg">
+                    <h3>TBD</h3>
+                    <p>Breed: Owl </p>
+                    <p>Age: -4 months </p>
+                    <p>Location: incubator </p>
+                    <p>Note: good...round </p>
+                    <a href="adoptR.html" class="adopt-button" 
+                    onclick="handleAdoption('TBD','Owl', '-4 months', ' incubator')">
+                    Adopt Me! </a>
+                    </div>
+                
+                  <div class="pet-card">
+                 <img src="images/pie.jpg" alt="C:\xampp\htdocs\CareRe\images\pie.jpg">
+                    <h3>π</h3>
+                    <p>Breed: Dutch </p>
+                    <p>Age: 1 year </p>
+                    <p>Location: Gujrat </p>
+                    <p>Note: Fluffy </p>
+                    <a href="adoptR.html" class="adopt-button" 
+                    onclick="handleAdoption('π', 'Dutch', '1 year', 'Gujrat ')">
+                    Adopt Me! </a>
+                    </div>
+
+                    <div class="pet-card">
+                        <img src="images/Pepper.jpg" alt="C:\xampp\htdocs\CareRe\images\Pepper.jpg">
+                        <h3>Pepper</h3>
+                        <p>Breed: Persian </p>
+                        <p>Age: 1 year </p>
+                        <p>Location: Islamabad </p>
+                        <p>Note: Playful but moody </p>
+                        <a href="adoptR.html" class="adopt-button" 
+                        onclick="handleAdoption('Pepper', 'Persian', '1 year', 'Islamabad ')">
+                        Adopt Me! </a>
+                        </div> 
+                
+                <div class="pet-card">
+                    <img src="images/Nugget.jpg" alt="C:\xampp\htdocs\CareRe\images\Nugget.jpg">
+                    <h3>Nugget</h3>
+                    <p>Breed: T-Rex </p>
+                    <p>Age: Extinct </p>
+                    <p>Location: underground </p>
+                    <p>Note: Vegan </p>
+                    <a href="adoptR.html" class="adopt-button" 
+                    onclick="handleAdoption('Nugget', 'Extinct', ' 9 months', 'underground')">
+                    Adopt Me! </a>
+                    </div> 
+              
+ <!-- Uploaded Pets Section -->
+ <h2 style="margin-top: 50px;">Uploaded Pets 🐾</h2>
+ <div class="pet-grid" id="uploaded-pets">
+     <!-- Dynamic content will be loaded here -->
+     <div id="loading" class="loading">Loading uploaded pets...</div>
+     <div id="error-message" class="error-message" style="display:none;"></div>
+ </div>
+</div>
+</section>
+
+
+
+<!-- Footer -->
+<footer>
+<div class="container">
+ <p>© 2025 CareReTM. All rights reserved. 🐾</p>
+</div>
+</footer>
+
+
+<script>
+    async function loadUploadedPets() {
+        try {
+            document.getElementById('loading').style.display = 'block';
+            document.getElementById('error-message').style.display = 'none';
+            
+            const response = await fetch('petsR.php');
+            
+            if (!response.ok) {
+                throw new Error('Network response was not ok');
+            }
+            
+            const pets = await response.json();
+            const container = document.getElementById('uploaded-pets');
+            container.innerHTML = '';
+            
+            if (pets.length === 0) {
+             
+            } else {
+                pets.forEach(pet => {
+                    const uploadTime = new Date(pet.upload_time).toLocaleString();
+                    const petCard = document.createElement('div');
+                    petCard.className = 'pet-card';
+                    petCard.innerHTML = `
+                        <img src="${pet.pet_image}" alt="${pet.pet_name}" 
+                             onerror="this.src='images/default-pet.jpg'">
+                        <h3>${pet.pet_name}</h3>
+                        <p><strong>Type:</strong> ${pet.pet_type}</p>
+                        <p><strong>Breed:</strong> ${pet.breed}</p>
+                        <p><strong>Age:</strong> ${pet.pet_age} months</p>
+                        <p><strong>Location:</strong> ${pet.location}</p>
+                        <p><strong>Notes:</strong> ${pet.pet_note}</p>
+                        <div class="upload-time">Uploaded: ${uploadTime}</div>
+                        <a href="adoptR.html" class="adopt-button" 
+                            onclick="handleAdoption(
+                                '${pet.pet_id}',
+                                '${pet.pet_name.replace(/'/g, "\\'")}', 
+                                '${pet.breed.replace(/'/g, "\\'")}', 
+                                '${pet.pet_age}', 
+                                '${pet.location.replace(/'/g, "\\'")}'
+                            )">
+                            Adopt Me!
+                        </a>
+                    `;
+                    container.appendChild(petCard);
+                });
+            }
+            
+            document.getElementById('loading').style.display = 'none';
+        } catch (error) {
+            console.error('Error loading pets:', error);
+            document.getElementById('loading').style.display = 'none';
+            document.getElementById('error-message').style.display = 'block';
+            document.getElementById('error-message').textContent = 
+                'Failed to load uploaded pets. Please try again later.';
+        }
+    }
+
+    // 🔁 Call function on page load
+    document.addEventListener("DOMContentLoaded", loadUploadedPets);
+</script>
+
+
+    
+</script>
+</body>
+</html>

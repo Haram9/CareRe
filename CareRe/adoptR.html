@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adoption Form - CareRe</title>
+    <link rel="stylesheet" href="styleR.css">
+    <script src="scriptR.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="container">
+        <h1 class="nav-title">CareRe 🐾</h1> <!-- Added a class for styling -->
+        <ul>
+             <li><a href="./indexR.html">Home</a></li>  <!-- Ensures proper linking -->
+            <li><a href="./indexR.html#about">About Us</a></li>
+            <li><a href="./indexR.html#contact">Contact</a></li>
+            <li><a href="./indexR.html#reviews">Reviews</a></li>
+            <li><a href="signR.html#signin" id="nav-sign-in">Sign In</a></li>
+            
+        </ul>
+    </div>
+</nav>
+
+<h2>Adoption Form</h2>
+
+<!-- Pet Information Display -->
+<div id="pet-info"></div>
+
+<!-- Adoption Form (Merged Forms) -->
+<form action="CareRe.php" method="POST">
+
+    <!-- Hidden Pet Details -->
+    <input type="hidden" id="petName" name="petName">
+    <input type="hidden" id="petBreed" name="petBreed">
+    <input type="hidden" id="petAge" name="petAge">
+    <input type="hidden" id="petLocation" name="petLocation">
+
+   <!-- User Input Fields -->
+    <div class="adoption-form">
+  <div class="form-group">
+    <label for="name">Your Name:</label>
+    <input type="text" id="name" name="name" required>
+  </div>
+
+  <div class="form-group">
+    <label for="email">Your Email:</label>
+    <input type="email" id="email" name="email" required>
+  </div>
+
+  <div class="form-group">
+    <label for="phone">Your Phone Number:</label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10,15}" required>
+  </div>
+
+  <div class="form-group">
+    <label for="pet_history">Have you ever had pets?</label>
+    <textarea id="pet_history" name="pet_history" placeholder="Short answer" required></textarea>
+  </div>
+  
+ 
+  <button type="submit">Submit</button>
+    
+    </div>
+</form>
+
+<script>
+    // Retrieve pet details from localStorage
+    const pet = JSON.parse(localStorage.getItem("selectedPet"));
+
+    if (pet) {
+        document.getElementById("pet-info").innerHTML = `
+            <h3>You are adopting: ${pet.name}</h3>
+            <p><strong>Breed:</strong> ${pet.breed}</p>
+            <p><strong>Age:</strong> ${pet.age}</p>
+            <p><strong>Location:</strong> ${pet.location}</p>
+        `;
+
+        // Set hidden input values
+        document.getElementById("petName").value = pet.name || "";
+        document.getElementById("petBreed").value = pet.breed || "";
+        document.getElementById("petAge").value = pet.age || "";
+        document.getElementById("petLocation").value = pet.location || "";
+    } else {
+        // Hide pet info if no pet is selected
+        document.getElementById("pet-info").style.display = "none";
+    }
+</script>
+
+</body>
+</html>
+
+
+
+
